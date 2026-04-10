@@ -1,0 +1,135 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — NSU Secure Solutions</title>
+  <style>
+    :root{
+      --ink:#0f172a;--muted:#64748b;--accent:#00b4d8;--bg:#f8fafc;--dark:#0a0f1e;
+      --card:#ffffff;--line:#e2e8f0;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;font-family:'Inter',sans-serif;background:var(--bg);color:var(--ink);line-height:1.7}
+    .topbar{background:var(--dark);border-bottom:1px solid rgba(255,255,255,0.06)}
+    .topbar-inner{max-width:980px;margin:0 auto;padding:14px 20px;display:flex;align-items:center;gap:10px}
+    .topbar img{width:28px;height:28px;object-fit:contain}
+    .topbar .brand{font-size:13px;font-weight:800;letter-spacing:.5px;color:#e2e8f0}
+    .hero{background:linear-gradient(160deg,#0a0f1e 0%,#0d2137 55%,#0a2744 100%);color:#fff;padding:46px 20px;position:relative;overflow:hidden}
+    .hero::after{content:'';position:absolute;inset:-40px; background:radial-gradient(ellipse at 20% -10%,rgba(0,180,216,0.16),transparent 60%);pointer-events:none}
+    .wrap{max-width:980px;margin:0 auto;position:relative;z-index:1}
+    .label{font-size:10px;font-weight:700;letter-spacing:2.5px;text-transform:uppercase;color:#7dd3fc;margin-bottom:8px;display:inline-flex;align-items:center;gap:8px}
+    .label::before{content:'';width:18px;height:1.5px;background:#7dd3fc}
+    h1{font-size:clamp(26px,4vw,40px);margin:0 0 8px}
+    .sub{color:rgba(226,232,240,.75);font-size:14px;margin:0}
+    .content{max-width:980px;margin:0 auto;padding:32px 20px 60px}
+    .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:26px;box-shadow:0 8px 30px rgba(2,6,23,0.06)}
+    .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:16px}
+    @media(max-width:700px){.contact-grid{grid-template-columns:1fr}}
+    .contact-card{background:#fff;border:1px solid #e2e8f0;border-radius:10px;padding:18px;display:flex;gap:12px;align-items:flex-start}
+    .ci{font-size:22px;flex-shrink:0}
+    .contact-card h4{font-size:14px;font-weight:700;margin:0 0 4px}
+    .contact-card p{font-size:13px;color:#64748b;margin:0}
+    .form{margin-top:24px;display:grid;grid-template-columns:1fr 1fr;gap:14px}
+    .form .full{grid-column:1/-1}
+    .form label{display:block;font-size:12px;font-weight:700;color:#475569;letter-spacing:.5px;margin-bottom:6px;text-transform:uppercase}
+    .form input,.form textarea, .form select{
+      width:100%;border:1.5px solid #e2e8f0;border-radius:8px;padding:12px 12px;font-family:inherit;font-size:14px;
+    }
+    .form textarea{min-height:120px;resize:vertical}
+    .btn{display:inline-flex;align-items:center;gap:8px;background:var(--accent);color:#fff;border:none;cursor:pointer;
+      padding:14px 22px;border-radius:8px;font-weight:800;letter-spacing:.3px}
+    .btn:hover{background:#0096b7}
+    .home-link{display:inline-flex;align-items:center;gap:8px;margin-top:18px;font-size:13px;color:var(--accent);text-decoration:none;font-weight:700}
+    .home-link:hover{text-decoration:underline}
+    a{color:#0ea5e9;text-decoration:none}
+    a:hover{text-decoration:underline}
+    footer{background:var(--dark);border-top:1px solid rgba(255,255,255,0.06);padding:36px 20px;text-align:center}
+    footer .brand{font-size:13px;font-weight:800;color:var(--accent);margin-bottom:6px;letter-spacing:1px}
+    footer p, footer a{font-size:12px;color:#44445a;text-decoration:none;letter-spacing:.5px}
+    footer a:hover{text-decoration:underline}
+    .footer-links{display:flex;justify-content:center;gap:24px;flex-wrap:wrap;margin-bottom:20px}
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <div class="topbar-inner">
+      <img src="images/logo.png" alt="NSU Secure Solutions logo" />
+      <div class="brand">NSU SECURE SOLUTIONS</div>
+    </div>
+  </div>
+
+  <section class="hero">
+    <div class="wrap">
+      <div class="label">Contact</div>
+      <h1>Get in Touch</h1>
+      <p class="sub">We’re here to help with your questions.</p>
+    </div>
+  </section>
+
+  <main class="content">
+    <div class="card">
+      <p>Reach us through any of the channels below. We typically respond within 24–48 hours.</p>
+      <div class="contact-grid">
+        <div class="contact-card"><div class="ci">📞</div><div><h4>Phone</h4><p><a href="tel:9677617985">9677617985</a></p></div></div>
+        <div class="contact-card"><div class="ci">✉️</div><div><h4>Email</h4><p><a href="mailto:info@nsusolutions.com">info@nsusolutions.com</a></p></div></div>
+        <div class="contact-card"><div class="ci">🌐</div><div><h4>Website</h4><p><a href="https://www.nsusolutions.com" target="_blank" rel="noopener">www.nsusolutions.com</a></p></div></div>
+        <div class="contact-card"><div class="ci">📍</div><div><h4>Cuddalore Branch</h4><p>Old Indian Bank Building, Ramanatham – Tholudur, 606303</p></div></div>
+        <div class="contact-card" style="grid-column:1/-1"><div class="ci">📍</div><div><h4>Chennai Branch</h4><p>New Srivari Building, 62/2B1, Rayala Nagar, Ramapuram, Chennai – 600089</p></div></div>
+      </div>
+
+      <h2 style="margin-top:28px">Contact Us Form</h2>
+      <form class="form" action="#" method="post">
+        <div>
+          <label for="c-name">Full Name</label>
+          <input id="c-name" name="name" type="text" placeholder="Your name" required>
+        </div>
+        <div>
+          <label for="c-phone">Phone</label>
+          <input id="c-phone" name="phone" type="tel" placeholder="10-digit mobile" required>
+        </div>
+        <div>
+          <label for="c-email">Email</label>
+          <input id="c-email" name="email" type="email" placeholder="you@example.com">
+        </div>
+        <div>
+          <label for="c-city">City</label>
+          <input id="c-city" name="city" type="text" placeholder="Your city">
+        </div>
+        <div class="full">
+          <label for="c-topic">Reason for Contact</label>
+          <select id="c-topic" name="topic">
+            <option>Free class registration</option>
+            <option>Course details</option>
+            <option>Fees & payment</option>
+            <option>Other</option>
+          </select>
+        </div>
+        <div class="full">
+          <label for="c-message">Message</label>
+          <textarea id="c-message" name="message" placeholder="Tell us how we can help"></textarea>
+        </div>
+        <div class="full">
+          <button class="btn" type="submit">Send Message →</button>
+        </div>
+      </form>
+
+      <a class="home-link" href="nsu-cybersecurity-v4_1.html">← Go to Home</a>
+    </div>
+  </main>
+
+  <footer>
+    <div class="brand">NSU SECURE_SOLUTIONS</div>
+    <p>NSU Secure Solutions Private Limited &amp; Vishan Computer Education</p>
+    <p style="margin-bottom:16px">Cuddalore &amp; Chennai, Tamil Nadu, India</p>
+    <div class="footer-links">
+      <a href="privacy-policy.html">Privacy Policy</a>
+      <a href="terms-of-use.html">Terms of Use</a>
+      <a href="contact.html">Contact</a>
+      <a href="#">Instagram</a>
+      <a href="https://wa.me/919677617985">WhatsApp</a>
+    </div>
+    <p style="font-size:11px;opacity:.5;max-width:600px;margin:0 auto">© 2025 NSU Secure Solutions Pvt. Ltd. All rights reserved. Cybersecurity training for educational and career development purposes only.</p>
+  </footer>
+</body>
+</html>

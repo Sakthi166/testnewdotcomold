@@ -1,0 +1,1489 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FREE Cybersecurity Career Class — NSU Secure Solutions</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Inter',sans-serif;background:#fff;color:#1a1a2e;line-height:1.6;overflow-x:hidden}
+
+/* ── STICKY TOP OFFER BAR ── */
+#offer-bar{
+  position:sticky;top:0;z-index:999;
+  background:#fff;border-bottom:1px solid #e8e8e8;
+  padding:10px 20px;
+  display:flex;align-items:center;justify-content:space-between;gap:12px;
+}
+.offer-bar-left{display:flex;align-items:center;gap:4px}
+.offer-bar-logo{width:28px;height:28px;object-fit:contain}
+.offer-bar-brand{
+  font-size:13px;font-weight:800;color:#0f172a;letter-spacing:0.5px;
+}
+.offer-bar-brand span{color:#00b4d8}
+.offer-bar-label{
+  display:flex;align-items:center;gap:6px;
+  font-weight:600;font-size:13px;color:#1a1a2e;
+}
+.badge-free{
+  background:#00b4d8;color:#fff;font-size:10px;font-weight:800;
+  letter-spacing:1px;text-transform:uppercase;padding:2px 8px;border-radius:4px;
+}
+.timer-box{
+  display:flex;align-items:center;gap:6px;
+  background:#f0f9ff;border:1px solid #bae6fd;
+  border-radius:8px;padding:4px 10px;
+  font-size:13px;font-weight:600;color:#0369a1;
+}
+.timer-box span{font-variant-numeric:tabular-nums}
+.offer-bar-btn{
+  background:#00b4d8;color:#fff;border:none;cursor:pointer;
+  padding:10px 22px;border-radius:10px;font-family:inherit;
+  font-size:14px;font-weight:700;white-space:nowrap;
+  transition:background .2s;flex-shrink:0;
+}
+.offer-bar-btn:hover{background:#0096b7}
+
+/* ── HERO ── */
+.hero{
+  background:linear-gradient(160deg,#0a0f1e 0%,#0d2137 55%,#0a2744 100%);
+  padding:56px 40px 60px;position:relative;overflow:hidden;
+}
+.hero-inner{
+  max-width:1100px;margin:0 auto;
+  display:grid;grid-template-columns:1fr 420px;gap:60px;align-items:center;
+}
+@media(max-width:900px){
+  .hero-inner{grid-template-columns:1fr;gap:40px}
+  .hero-right-panel{display:none}
+}
+.hero-left{position:relative;z-index:2}
+.hero::before{
+  content:'';position:absolute;inset:0;
+  background:radial-gradient(ellipse at 30% -10%,rgba(0,180,216,0.14) 0%,transparent 65%),
+             radial-gradient(ellipse at 80% 80%,rgba(0,180,216,0.05) 0%,transparent 50%);
+  pointer-events:none;
+}
+/* floating hex decorations */
+.hero-hex{position:absolute;border:1px solid rgba(0,180,216,0.1);border-radius:4px;transform:rotate(45deg);pointer-events:none;}
+.hero-eyebrow{
+  display:inline-flex;align-items:center;gap:8px;
+  background:rgba(0,180,216,0.08);border:1px solid rgba(0,180,216,0.25);
+  border-radius:4px;padding:6px 16px;margin-bottom:22px;
+  font-size:11px;letter-spacing:2.5px;text-transform:uppercase;color:#00b4d8;
+  font-weight:600;
+}
+.hero-eyebrow::before{content:'';display:block;width:6px;height:6px;border-radius:50%;background:#00b4d8;animation:blink 1.4s step-end infinite;}
+@keyframes blink{50%{opacity:0}}
+.hero h1{
+  font-size:clamp(28px,4.5vw,52px);font-weight:900;color:#fff;
+  line-height:1.08;margin-bottom:14px;letter-spacing:-0.5px;
+}
+.hero h1 .accent{color:#00b4d8;position:relative;display:inline-block;}
+.hero h1 .accent::after{content:'';position:absolute;bottom:2px;left:0;right:0;height:3px;background:#00b4d8;opacity:0.3;border-radius:2px;}
+.hero h1 .dim{color:rgba(255,255,255,0.55);font-weight:400;font-size:0.84em;display:block;margin-top:8px;}
+.typewriter{display:inline-block;border-right:2px solid #ef4444;padding-right:3px;animation:tw-cursor 0.8s step-end infinite;color:#ef4444;font-weight:800;}
+.typewriter-punct{color:#ef4444;font-weight:800;}
+@keyframes tw-cursor{50%{border-color:transparent}}
+.hero-sub{font-size:clamp(15px,1.8vw,17px);color:rgba(255,255,255,0.68);max-width:560px;margin:0 0 32px;line-height:1.65;}
+.hero-sub strong{color:#fff}
+
+.hero-cta-group{display:flex;flex-direction:column;align-items:flex-start;gap:10px;margin-bottom:18px}
+.hero-btn-main{
+  display:inline-flex;align-items:center;gap:10px;
+  background:#00b4d8;color:#fff;border:none;cursor:pointer;
+  padding:18px 40px;border-radius:6px;font-family:inherit;
+  font-size:16px;font-weight:800;letter-spacing:.3px;
+  transition:all .25s;box-shadow:0 8px 40px rgba(0,180,216,0.35);
+  position:relative;overflow:hidden;
+}
+.hero-btn-main::before{content:'';position:absolute;inset:0;background:linear-gradient(90deg,transparent,rgba(255,255,255,0.15),transparent);transform:translateX(-100%);transition:transform .5s;}
+.hero-btn-main:hover::before{transform:translateX(100%)}
+.hero-btn-main:hover{background:#0096b7;transform:translateY(-2px);box-shadow:0 12px 50px rgba(0,180,216,0.45)}
+.hero-microcopy{
+  display:flex;align-items:center;gap:6px;
+  font-size:11px;color:rgba(255,255,255,0.4);letter-spacing:0.5px;
+}
+.hero-microcopy i{color:#00ff88;font-size:10px}
+
+/* Hero trust pills */
+.hero-trust{
+  display:flex;flex-wrap:wrap;gap:16px;
+  margin-top:36px;padding-top:28px;border-top:1px solid rgba(255,255,255,0.08);
+}
+.trust-pill{display:flex;align-items:center;gap:8px;font-size:13px;color:rgba(255,255,255,0.6)}
+.trust-pill i{color:#00b4d8;font-size:13px}
+
+/* Hero right panel - visual card */
+.hero-right-panel{
+  position:relative;z-index:2;
+}
+.hero-card{
+  background:rgba(255,255,255,0.04);border:1px solid rgba(0,180,216,0.2);
+  border-radius:16px;padding:28px;backdrop-filter:blur(12px);
+  animation:heroCardFloat 6s ease-in-out infinite;
+}
+@keyframes heroCardFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+.hero-card-title{font-size:12px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:#00b4d8;margin-bottom:18px;display:flex;align-items:center;gap:8px}
+.hero-card-title::before{content:'';width:8px;height:8px;background:#00b4d8;border-radius:50%;animation:blink 1.4s step-end infinite}
+.hero-card-stat{display:flex;align-items:center;justify-content:space-between;padding:14px 0;border-bottom:1px solid rgba(255,255,255,0.06)}
+.hero-card-stat:last-of-type{border-bottom:none}
+.hcs-label{font-size:13px;color:rgba(255,255,255,0.55)}
+.hcs-val{font-size:18px;font-weight:800;color:#fff}
+.hcs-val.cyan{color:#00b4d8}
+.hcs-val.green{color:#00ff88}
+.hero-card-badge{
+  margin-top:18px;background:rgba(0,180,216,0.1);border:1px solid rgba(0,180,216,0.25);
+  border-radius:8px;padding:14px;text-align:center;
+}
+.hero-card-badge .label{font-size:10px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:#94a3b8;margin-bottom:4px}
+.hero-card-badge .val{font-size:15px;font-weight:700;color:#fff}
+
+/* ── MARQUEE ── */
+.marquee-wrap{background:#f8fafc;border-top:1px solid #e8ecf0;border-bottom:1px solid #e8ecf0;padding:14px 0;overflow:hidden}
+.marquee-label{text-align:center;font-size:11px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:#94a3b8;margin-bottom:12px}
+.marquee-track{display:flex;gap:40px;animation:marquee 22s linear infinite;width:max-content}
+.marquee-wrap:hover .marquee-track{animation-play-state:paused}
+.marquee-item{
+  white-space:nowrap;font-size:13px;font-weight:700;
+  color:#64748b;display:flex;align-items:center;gap:8px;
+  padding:0 20px;border-right:1px solid #e2e8f0;
+}
+.marquee-item:last-child{border-right:none}
+@keyframes marquee{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
+
+/* ── SECTION WRAPPER ── */
+.section{padding:60px 20px;max-width:760px;margin:0 auto}
+.section-sm{padding:44px 20px;max-width:760px;margin:0 auto}
+.section-full{padding:60px 20px;background:#f8fafc;border-top:1px solid #e8ecf0;border-bottom:1px solid #e8ecf0}
+.section-full .section-inner{max-width:760px;margin:0 auto}
+.section-label{
+  font-size:10px;font-weight:700;letter-spacing:2.5px;text-transform:uppercase;
+  color:#00b4d8;margin-bottom:8px;display:flex;align-items:center;gap:8px;
+}
+.section-label::before{content:'';display:block;width:18px;height:1.5px;background:#00b4d8}
+
+.section h2,.section-full h2{font-size:clamp(22px,4vw,34px);font-weight:800;color:#0f172a;margin-bottom:6px;line-height:1.15}
+.section-desc{font-size:15px;color:#64748b;margin-bottom:32px}
+
+/* divider */
+.divider{max-width:760px;margin:0 auto;height:1px;background:linear-gradient(90deg,transparent,#e2e8f0,transparent)}
+
+/* ── PROBLEM CARDS ── */
+.problem-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:24px}
+@media(max-width:560px){.problem-grid{grid-template-columns:1fr}}
+.problem-card{
+  background:#fff;border:1px solid #e2e8f0;border-left:3px solid #ff6b35;
+  border-radius:8px;padding:20px;transition:.2s;
+}
+.problem-card:hover{border-color:#ff6b35;transform:translateY(-2px);box-shadow:0 4px 20px rgba(255,107,53,0.08)}
+.problem-card .p-icon{font-size:22px;margin-bottom:8px;display:block}
+.problem-card strong{display:block;color:#0f172a;font-size:15px;font-weight:700;margin-bottom:5px}
+.problem-card p{font-size:13px;color:#64748b;line-height:1.55}
+
+.callout{
+  background:#fff7ed;border:1px solid #fed7aa;border-left:3px solid #ff6b35;
+  border-radius:0 8px 8px 0;padding:18px 22px;font-size:15px;color:#1e293b;font-weight:500;
+}
+.callout i{color:#ff6b35;margin-right:8px}
+
+/* ── PAIN LIST ── */
+.pain-list{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:32px}
+@media(max-width:560px){.pain-list{grid-template-columns:1fr}}
+.pain-list li{
+  display:flex;align-items:flex-start;gap:10px;
+  background:#fff;border:1px solid #e2e8f0;border-radius:8px;
+  padding:14px;font-size:14px;color:#475569;
+}
+.pain-list li .x{font-size:15px;color:#ef4444;font-weight:700;flex-shrink:0;margin-top:1px}
+
+  .consequence-box{
+    background:linear-gradient(135deg,#ef4444 0%, #dc2626 100%);
+    border:1px solid #b91c1c;border-radius:12px;
+    padding:28px;text-align:center;
+  }
+  .consequence-box .warn{font-size:11px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:#fee2e2;margin-bottom:10px;display:block}
+  .consequence-box h3{font-size:clamp(18px,2.5vw,24px);font-weight:800;color:#fff;margin-bottom:10px}
+  .consequence-box p{font-size:15px;color:#fee2e2}
+
+/* ── MID CTA BANNER ── */
+.mid-cta{
+  text-align:center;padding:48px 20px;
+  background:linear-gradient(to right,transparent,rgba(0,180,216,0.04),transparent);
+  border-top:1px solid #e2e8f0;border-bottom:1px solid #e2e8f0;
+}
+.mid-cta p{font-size:18px;font-weight:700;color:#0f172a;margin-bottom:20px}
+.mid-cta p em{font-style:normal;color:#00b4d8}
+.mid-cta-btn{
+  display:inline-flex;align-items:center;gap:10px;
+  background:#00b4d8;color:#fff;border:none;cursor:pointer;
+  padding:15px 38px;border-radius:8px;font-family:inherit;
+  font-size:16px;font-weight:700;letter-spacing:.2px;
+  transition:all .2s;box-shadow:0 4px 20px rgba(0,180,216,0.25);
+  text-decoration:none;
+}
+.mid-cta-btn:hover{background:#0096b7;transform:translateY(-1px)}
+
+/* ── COMPARE 2-COL ── */
+.compare-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media(max-width:580px){.compare-grid{grid-template-columns:1fr}}
+.comp-col{border-radius:8px;overflow:hidden}
+.comp-head{padding:14px 20px;font-size:12px;font-weight:800;letter-spacing:1.5px;text-transform:uppercase;display:flex;align-items:center;gap:8px}
+.comp-head.bad{background:rgba(239,68,68,0.07);color:#ef4444;border:1px solid rgba(239,68,68,0.18);border-bottom:none}
+.comp-head.good{background:rgba(0,180,216,0.07);color:#00b4d8;border:1px solid rgba(0,180,216,0.2);border-bottom:none}
+.comp-body.bad-body{border:1px solid rgba(239,68,68,0.12);border-top:none;border-radius:0 0 8px 8px}
+.comp-body.good-body{border:1px solid rgba(0,180,216,0.15);border-top:none;border-radius:0 0 8px 8px}
+.comp-row{display:flex;align-items:flex-start;gap:10px;padding:13px 18px;border-bottom:1px solid #f1f5f9;font-size:14px}
+.comp-row:last-child{border-bottom:none}
+.comp-row .icon{flex-shrink:0;font-weight:700;margin-top:1px}
+.comp-row .icon.x{color:#ef4444}
+.comp-row .icon.check{color:#22c55e}
+.comp-row.bad-row{color:#64748b}
+.comp-row.good-row{color:#1e293b}
+
+/* ── LEARN GRID ── */
+.learn-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media(max-width:560px){.learn-grid{grid-template-columns:1fr}}
+.learn-item{
+  display:flex;gap:14px;align-items:flex-start;
+  background:#fff;border:1px solid #e2e8f0;border-radius:8px;
+  padding:18px;transition:.2s;
+}
+.learn-item:hover{border-color:rgba(0,180,216,0.3);background:#f0f9ff}
+.learn-num{
+  font-size:11px;font-weight:700;color:#00b4d8;
+  background:rgba(0,180,216,0.08);border:1px solid rgba(0,180,216,0.2);
+  min-width:32px;height:32px;display:flex;align-items:center;justify-content:center;
+  border-radius:6px;flex-shrink:0;
+}
+.learn-text h4{font-size:14px;font-weight:700;color:#0f172a;margin-bottom:4px}
+.learn-text p{font-size:13px;color:#64748b;line-height:1.5}
+
+/* ── WHO ── */
+.who-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media(max-width:580px){.who-grid{grid-template-columns:1fr}}
+.who-col{border-radius:8px;overflow:hidden}
+.who-head{padding:14px 20px;font-size:12px;font-weight:800;letter-spacing:1.5px;text-transform:uppercase;display:flex;align-items:center;gap:8px}
+.who-head.yes{background:rgba(34,197,94,0.07);color:#16a34a;border:1px solid rgba(34,197,94,0.18);border-bottom:none}
+.who-head.no{background:rgba(239,68,68,0.06);color:#ef4444;border:1px solid rgba(239,68,68,0.15);border-bottom:none}
+.who-list{list-style:none}
+  .who-list.yes-list{border:1px solid rgba(34,197,94,0.3);border-top:none;border-radius:0 0 8px 8px}
+  .who-list.no-list{border:1px solid rgba(239,68,68,0.3);border-top:none;border-radius:0 0 8px 8px}
+  .who-list li{display:flex;gap:10px;align-items:flex-start;padding:12px 18px;border-bottom:1px solid #dbe3ee;font-size:14px;color:#475569;line-height:1.5}
+.who-list li:last-child{border-bottom:none}
+
+/* ── BONUS CARDS ── */
+.bonus-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media(max-width:560px){.bonus-grid{grid-template-columns:1fr}}
+.bonus-card{
+  background:#fff;border:1px solid #e2e8f0;border-top:2px solid #00b4d8;
+  border-radius:0 0 10px 10px;padding:24px 20px;text-align:center;
+  position:relative;transition:.25s;
+}
+.bonus-card:hover{box-shadow:0 6px 24px rgba(0,180,216,0.12);transform:translateY(-3px)}
+.bonus-tag{
+  position:absolute;top:-12px;left:50%;transform:translateX(-50%);
+  background:#00b4d8;color:#fff;font-size:9px;font-weight:800;
+  letter-spacing:1.5px;padding:3px 12px;border-radius:40px;white-space:nowrap;
+}
+.bonus-icon{font-size:28px;color:#00b4d8;margin:10px 0 12px}
+.bonus-card h4{font-size:15px;font-weight:700;color:#0f172a;margin-bottom:6px}
+.bonus-card p{font-size:13px;color:#64748b;line-height:1.5}
+.bonus-value{
+  display:inline-block;font-size:11px;font-weight:700;
+  color:#16a34a;background:#dcfce7;padding:2px 10px;
+  border-radius:40px;margin-top:10px;letter-spacing:.5px;
+}
+
+/* ── ABOUT ── */
+.about-wrap{display:grid;grid-template-columns:1fr 1.5fr;gap:44px;align-items:center}
+@media(max-width:640px){.about-wrap{grid-template-columns:1fr}}
+.about-visual{text-align:center}
+.about-logo{
+    display:inline-flex;flex-direction:column;align-items:center;
+    width:180px;height:180px;border:2px solid #00b4d8;border-radius:12px;
+    justify-content:center;gap:4px;background:rgba(0,180,216,0.04);margin-bottom:20px;
+  }
+.about-logo img{max-width:160px;max-height:160px;object-fit:contain}
+.about-stats{display:flex;justify-content:center;gap:28px}
+.astat{text-align:center}
+.astat strong{display:block;font-size:20px;font-weight:800;color:#00b4d8}
+.astat span{font-size:11px;color:#94a3b8;letter-spacing:.5px}
+.about-text h3{font-size:22px;font-weight:800;color:#0f172a;margin-bottom:12px;line-height:1.3}
+.about-text p{font-size:14px;color:#64748b;margin-bottom:12px;line-height:1.7}
+.focus-list{list-style:none;margin-top:16px}
+.focus-list li{display:flex;gap:10px;align-items:flex-start;font-size:14px;margin-bottom:8px;color:#475569}
+.focus-list li i{color:#00b4d8;margin-top:3px;flex-shrink:0}
+
+/* ── REALITY CARDS ── */
+.reality-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin-bottom:28px}
+.reality-card{background:#fff;border:1px solid #e2e8f0;border-radius:8px;padding:20px}
+.reality-label{font-size:10px;font-weight:800;letter-spacing:2px;text-transform:uppercase;margin-bottom:8px;display:flex;align-items:center;gap:6px;color:#ef4444}
+.reality-card h4{font-size:15px;font-weight:700;color:#0f172a;margin-bottom:5px}
+.reality-card p{font-size:13px;color:#64748b;line-height:1.55}
+.reality-bridge{
+  background:linear-gradient(135deg,rgba(0,180,216,0.05),rgba(0,255,136,0.03));
+  border:1px solid rgba(0,180,216,0.18);border-radius:8px;padding:28px;text-align:center;
+}
+.reality-bridge p{font-size:17px;font-weight:600;color:#1e293b;line-height:1.6}
+.reality-bridge p em{font-style:normal;color:#00b4d8}
+
+/* ── SCARCITY ── */
+.scarcity-box{
+  background:#fffbeb;border:1px solid rgba(245,158,11,0.25);border-radius:10px;
+  padding:40px 32px;max-width:660px;margin:0 auto;text-align:center;position:relative;overflow:hidden;
+}
+.scarcity-box::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at 50% 0%,rgba(245,158,11,0.05) 0%,transparent 65%);pointer-events:none}
+.scarcity-icon{font-size:40px;color:#f59e0b;margin-bottom:14px}
+.scarcity-box h3{font-size:clamp(20px,3vw,28px);font-weight:800;color:#0f172a;margin-bottom:8px}
+.scarcity-box p{font-size:15px;color:#64748b;margin-bottom:20px}
+.batch-counter{
+  display:inline-flex;align-items:center;gap:12px;
+  background:rgba(245,158,11,0.08);border:1px solid rgba(245,158,11,0.25);
+  padding:12px 24px;border-radius:8px;margin-bottom:18px;
+}
+.batch-counter .n{font-size:36px;font-weight:900;color:#d97706;line-height:1}
+.batch-counter .l{font-size:13px;color:#64748b;text-align:left;line-height:1.4}
+.batch-note{font-size:12px;color:#94a3b8;letter-spacing:.3px}
+
+/* ── CTA SECTION ── */
+.cta-section{
+  background:linear-gradient(160deg,#0a0f1e 0%,#0d2137 60%,#0a2744 100%);
+  padding:72px 20px;text-align:center;position:relative;overflow:hidden;
+}
+.cta-section::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at 50% 30%,rgba(0,180,216,0.1) 0%,transparent 65%);pointer-events:none}
+.cta-section h2{font-size:clamp(26px,5vw,48px);font-weight:900;color:#fff;margin-bottom:12px;line-height:1.1}
+.cta-section h2 .accent{color:#00b4d8}
+.cta-section .sub{font-size:17px;color:rgba(255,255,255,0.6);max-width:520px;margin:0 auto 36px;line-height:1.65}
+.cta-main-btn{
+  display:inline-flex;align-items:center;gap:12px;
+  background:#00b4d8;color:#fff;border:none;cursor:pointer;
+  padding:20px 52px;border-radius:6px;font-family:inherit;
+  font-size:17px;font-weight:800;letter-spacing:.3px;
+  transition:all .25s;box-shadow:0 0 50px rgba(0,180,216,0.3);
+  text-decoration:none;position:relative;overflow:hidden;
+}
+.cta-main-btn::before{content:'';position:absolute;inset:0;background:linear-gradient(90deg,transparent,rgba(255,255,255,0.15),transparent);transform:translateX(-100%);transition:transform .5s}
+.cta-main-btn:hover::before{transform:translateX(100%)}
+.cta-main-btn:hover{transform:translateY(-2px);box-shadow:0 6px 60px rgba(0,180,216,0.5);background:#0096b7}
+.cta-guarantees{
+  display:flex;justify-content:center;gap:28px;flex-wrap:wrap;
+  margin-top:36px;padding-top:28px;border-top:1px solid rgba(255,255,255,0.08);
+}
+.guar-item{display:flex;align-items:center;gap:8px;font-size:12px;color:rgba(255,255,255,0.5);letter-spacing:.3px}
+.guar-item i{color:#00ff88}
+
+/* ── FAQ ── */
+.faq-wrap{display:flex;flex-direction:column;gap:0}
+.faq-item{
+  background:#fff;border:1px solid #e2e8f0;border-radius:0;
+  border-bottom:none;overflow:hidden;transition:border-color .2s;
+}
+.faq-item:first-child{border-radius:10px 10px 0 0}
+.faq-item:last-child{border-radius:0 0 10px 10px;border-bottom:1px solid #e2e8f0}
+.faq-item.open{border-color:rgba(0,180,216,0.3)}
+.faq-q{
+  width:100%;background:none;border:none;color:#0f172a;font-family:inherit;
+  font-size:15px;font-weight:600;text-align:left;padding:18px 20px;
+  cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:12px;transition:background .2s;
+}
+.faq-q:hover{background:#f8fafc}
+.faq-q .arrow{font-size:20px;color:#00b4d8;flex-shrink:0;transition:transform .3s ease;font-weight:400;line-height:1}
+.faq-item.open .arrow{transform:rotate(45deg)}
+.faq-a{
+  font-size:14px;color:#64748b;line-height:1.7;
+  max-height:0;overflow:hidden;transition:max-height .4s cubic-bezier(.4,0,.2,1),padding .3s;
+}
+.txt-green{color:#22c55e;font-weight:700}
+.txt-red{color:#ef4444;font-weight:700}
+.faq-item.open .faq-a{max-height:600px;padding:0 20px 18px}
+
+/* ── CONTACT ── */
+.contact-section{background:#f8fafc;border-top:1px solid #e8ecf0;padding:52px 20px}
+.contact-inner{max-width:760px;margin:0 auto}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:24px}
+@media(max-width:560px){.contact-grid{grid-template-columns:1fr}}
+.contact-card{
+  background:#fff;border:1px solid #e2e8f0;border-radius:10px;
+  padding:18px;display:flex;align-items:flex-start;gap:14px;
+  transition:box-shadow .2s;
+}
+.contact-card:hover{box-shadow:0 4px 16px rgba(0,0,0,0.06)}
+.ci{font-size:22px;flex-shrink:0}
+.contact-card h4{font-size:14px;font-weight:700;color:#0f172a;margin-bottom:2px}
+.contact-card p{font-size:13px;color:#64748b}
+.contact-card a{color:#00b4d8;text-decoration:none}
+.contact-card a:hover{text-decoration:underline}
+
+/* ── BOTTOM STICKY BAR ── */
+#bottom-bar{
+  position:fixed;bottom:0;left:0;right:0;z-index:998;
+  background:#fff;border-top:1px solid #e2e8f0;
+  padding:12px 20px;display:flex;align-items:center;justify-content:space-between;gap:12px;
+  box-shadow:0 -4px 24px rgba(0,0,0,0.08);
+}
+.bottom-price{display:flex;align-items:center;gap:8px}
+.bottom-price .free-label{font-size:18px;font-weight:900;color:#00b4d8}
+.bottom-timer{font-size:12px;color:#64748b}
+.bottom-safe{font-size:12px;color:#94a3b8}
+.bottom-btn{
+  background:#00b4d8;color:#fff;border:none;cursor:pointer;
+  padding:12px 28px;border-radius:8px;font-family:inherit;
+  font-size:14px;font-weight:700;white-space:nowrap;
+  transition:background .2s;
+}
+.bottom-btn:hover{background:#0096b7}
+
+/* ── ABOUT STAT ROW ── */
+.about-stat-row{display:flex;gap:24px;flex-wrap:wrap;margin-top:24px;padding-top:24px;border-top:1px solid #e2e8f0}
+.about-stat .num{font-size:22px;font-weight:900;color:#00b4d8}
+.about-stat .lbl{font-size:12px;color:#94a3b8}
+
+/* ── MODAL / ENROLL FORM ── */
+.modal-overlay{
+  position:fixed;inset:0;z-index:9999;background:rgba(10,15,30,0.85);
+  display:flex;align-items:center;justify-content:center;padding:20px;
+  opacity:0;pointer-events:none;transition:opacity .3s ease;backdrop-filter:blur(6px);
+}
+.modal-overlay.open{opacity:1;pointer-events:all}
+.modal-box{
+  background:#fff;border-radius:16px;padding:36px 32px;
+  max-width:480px;width:100%;position:relative;
+  transform:translateY(20px);transition:transform .35s cubic-bezier(.22,1,.36,1);
+  box-shadow:0 24px 80px rgba(0,0,0,0.35);
+}
+.modal-overlay.open .modal-box{transform:translateY(0)}
+.modal-close{
+  position:absolute;top:14px;right:16px;background:none;border:none;cursor:pointer;
+  font-size:22px;color:#94a3b8;line-height:1;padding:4px;
+}
+.modal-close:hover{color:#0f172a}
+.modal-badge{display:inline-block;background:#dcfce7;color:#16a34a;font-size:10px;font-weight:800;letter-spacing:1.5px;text-transform:uppercase;padding:3px 12px;border-radius:40px;margin-bottom:12px}
+.modal-box h3{font-size:22px;font-weight:800;color:#0f172a;margin-bottom:6px;line-height:1.2}
+.modal-box p{font-size:14px;color:#64748b;margin-bottom:22px}
+.form-group{margin-bottom:16px}
+.form-group label{display:block;font-size:12px;font-weight:700;color:#475569;letter-spacing:.5px;margin-bottom:6px;text-transform:uppercase}
+.form-group input,.form-group select{
+  width:100%;border:1.5px solid #e2e8f0;border-radius:8px;
+  padding:12px 14px;font-family:inherit;font-size:14px;color:#0f172a;
+  transition:border-color .2s,box-shadow .2s;outline:none;background:#fff;
+}
+.form-group input:focus,.form-group select:focus{border-color:#00b4d8;box-shadow:0 0 0 3px rgba(0,180,216,0.1)}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.enroll-submit{
+  width:100%;background:#00b4d8;color:#fff;border:none;cursor:pointer;
+  padding:15px;border-radius:8px;font-family:inherit;font-size:15px;font-weight:800;
+  transition:all .2s;box-shadow:0 4px 20px rgba(0,180,216,0.3);margin-top:4px;
+  position:relative;overflow:hidden;
+}
+.enroll-submit::before{content:'';position:absolute;inset:0;background:linear-gradient(90deg,transparent,rgba(255,255,255,0.15),transparent);transform:translateX(-100%);transition:transform .5s;}
+.enroll-submit:hover::before{transform:translateX(100%)}
+.enroll-submit:hover{background:#0096b7;transform:translateY(-1px)}
+.modal-note{font-size:11px;color:#94a3b8;text-align:center;margin-top:12px;display:flex;align-items:center;justify-content:center;gap:5px}
+.modal-note i{color:#00ff88}
+.enroll-success{display:none;text-align:center;padding:20px 0}
+.enroll-success .big-check{font-size:52px;margin-bottom:12px}
+.enroll-success h4{font-size:20px;font-weight:800;color:#0f172a;margin-bottom:8px}
+.enroll-success p{font-size:14px;color:#64748b}
+
+/* ── GLOBAL PAGE ANIMATIONS ── */
+@keyframes fadeInUp{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:translateY(0)}}
+@keyframes fadeInLeft{from{opacity:0;transform:translateX(-30px)}to{opacity:1;transform:translateX(0)}}
+@keyframes fadeInRight{from{opacity:0;transform:translateX(30px)}to{opacity:1;transform:translateX(0)}}
+@keyframes scaleIn{from{opacity:0;transform:scale(0.92)}to{opacity:1;transform:scale(1)}}
+@keyframes shimmer{0%{background-position:-200% 0}100%{background-position:200% 0}}
+@keyframes pulse-glow{0%,100%{box-shadow:0 0 0 0 rgba(0,180,216,0.3)}50%{box-shadow:0 0 0 10px rgba(0,180,216,0)}}
+@keyframes floatHex{0%,100%{transform:rotate(45deg) translateY(0)}50%{transform:rotate(45deg) translateY(-14px)}}
+@keyframes scanLine{0%{transform:translateY(-100%)}100%{transform:translateY(100vh)}}
+@keyframes gridPulse{0%,100%{opacity:0.03}50%{opacity:0.06}}
+
+/* Animated scan line on hero */
+.hero::after{
+  content:'';position:absolute;left:0;right:0;height:2px;
+  background:linear-gradient(90deg,transparent,rgba(0,180,216,0.4),transparent);
+  animation:scanLine 8s linear infinite;pointer-events:none;z-index:1;
+}
+
+/* Scroll reveal - elements animate when in view */
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .6s ease,transform .6s ease}
+.reveal.visible{opacity:1;transform:translateY(0)}
+.reveal-left{opacity:0;transform:translateX(-28px);transition:opacity .6s ease,transform .6s ease}
+.reveal-left.visible{opacity:1;transform:translateX(0)}
+.reveal-scale{opacity:0;transform:scale(0.94);transition:opacity .5s ease,transform .5s ease}
+.reveal-scale.visible{opacity:1;transform:scale(1)}
+
+/* Stagger children */
+.stagger > *{opacity:0;transform:translateY(20px);transition:opacity .5s ease,transform .5s ease}
+.stagger.visible > *:nth-child(1){opacity:1;transform:none;transition-delay:.0s}
+.stagger.visible > *:nth-child(2){opacity:1;transform:none;transition-delay:.08s}
+.stagger.visible > *:nth-child(3){opacity:1;transform:none;transition-delay:.16s}
+.stagger.visible > *:nth-child(4){opacity:1;transform:none;transition-delay:.24s}
+.stagger.visible > *:nth-child(5){opacity:1;transform:none;transition-delay:.32s}
+.stagger.visible > *:nth-child(6){opacity:1;transform:none;transition-delay:.40s}
+
+/* Pulse on main CTAs */
+.hero-btn-main,.cta-main-btn,.bottom-btn{animation:pulse-glow 3s ease-in-out infinite}
+
+/* Shimmer on section labels */
+.section-label{position:relative;overflow:hidden}
+.section-label::after{content:'';position:absolute;top:0;left:-100%;width:60%;height:100%;
+  background:linear-gradient(90deg,transparent,rgba(0,180,216,0.3),transparent);
+  animation:shimmer 3s linear infinite;
+}
+
+/* Animated grid background on dark sections */
+.cta-section{position:relative;overflow:hidden}
+.cta-section::before{
+  content:'';position:absolute;inset:0;
+  background-image:repeating-linear-gradient(0deg,transparent,transparent 39px,rgba(0,180,216,0.04) 39px,rgba(0,180,216,0.04) 40px),
+    repeating-linear-gradient(90deg,transparent,transparent 39px,rgba(0,180,216,0.04) 39px,rgba(0,180,216,0.04) 40px);
+  animation:gridPulse 4s ease-in-out infinite;pointer-events:none;
+}
+
+/* Mobile adjustments */
+@media(max-width:640px){
+    .about-wrap{grid-template-columns:1fr}
+    #bottom-bar{padding-bottom:16px}
+    .offer-bar-brand{display:inline}
+    .offer-bar-logo{width:22px;height:22px}
+    .offer-bar-left{gap:6px}
+    .hero{padding:40px 20px 48px}
+    .hero-cta-group{align-items:stretch}
+  }
+@media(max-width:400px){
+    .timer-box{display:none}
+    .form-row{grid-template-columns:1fr}
+    .modal-overlay{align-items:flex-start}
+    .modal-box{margin-top:14px;padding:24px 18px;max-height:calc(100vh - 28px);overflow:auto}
+    .modal-close{top:10px;right:12px}
+  }
+
+/* ══════════════════════════════════════════
+   SECTION BACKGROUND TREATMENTS
+     Applied to specific sections only — not the full page
+     ══════════════════════════════════════════ */
+  .bg-hero-section{
+    background:linear-gradient(160deg,#0a0f1e 0%,#0d2137 55%,#0a2744 100%);
+    color:#e2e8f0;
+    border-top:none;
+    border-bottom:none;
+  }
+  .bg-hero-section::before{display:none}
+  .bg-hero-section::after{display:none}
+  .bg-hero-section h2{color:#fff}
+  .bg-hero-section .section-desc{color:rgba(226,232,240,0.75)}
+    .bg-hero-section .section-label{color:#7dd3fc}
+  .highlight-note{
+    background:linear-gradient(135deg,rgba(0,180,216,0.10),rgba(0,180,216,0.04));
+    border:1px solid rgba(0,180,216,0.25);
+    border-left:3px solid #00b4d8;
+    border-radius:0 10px 10px 0;
+    padding:22px 24px;
+    margin-bottom:32px;
+  }
+  .highlight-note p{font-size:15px;line-height:1.8;margin:0}
+  .bg-hero-section .highlight-note p{color:#e2e8f0}
+  .compare-grid.comp-strong .comp-col{
+    background:#ffffff;
+    border:1px solid #e2e8f0;
+    box-shadow:0 10px 30px rgba(2,6,23,0.08);
+  }
+  .compare-grid.comp-strong .comp-col:first-child{
+    background:rgba(239,68,68,0.06);
+  }
+  .compare-grid.comp-strong .comp-col:last-child{
+    background:rgba(14,165,233,0.06);
+  }
+  .compare-grid.comp-strong .comp-row{font-weight:600}
+  .compare-grid.comp-strong .comp-head{background:transparent}
+  .compare-grid.comp-strong .comp-body{background:transparent}
+  .compare-grid.comp-strong .comp-row{border-bottom:1px solid #e2e8f0}
+
+/* 1. PROBLEM SECTION — subtle dot grid */
+.bg-dots{
+  position:relative;
+}
+.bg-dots::before{
+  content:'';position:absolute;inset:0;z-index:0;pointer-events:none;
+  background-image:radial-gradient(circle,rgba(0,180,216,0.12) 1px,transparent 1px);
+  background-size:26px 26px;
+  mask-image:radial-gradient(ellipse 80% 80% at 50% 50%,#000 40%,transparent 100%);
+  -webkit-mask-image:radial-gradient(ellipse 80% 80% at 50% 50%,#000 40%,transparent 100%);
+}
+.bg-dots > *{position:relative;z-index:1}
+
+/* 2. PAIN SECTION — warm diagonal stripe */
+.bg-stripes{
+  position:relative;
+}
+.bg-stripes::before{
+  content:'';position:absolute;inset:0;z-index:0;pointer-events:none;
+  background-image:repeating-linear-gradient(
+    -55deg,
+    transparent,
+    transparent 18px,
+    rgba(255,107,53,0.04) 18px,
+    rgba(255,107,53,0.04) 19px
+  );
+}
+.bg-stripes > *{position:relative;z-index:1}
+
+/* 3. CURRICULUM (section-full) — soft cyan mesh */
+.section-full{
+  position:relative;overflow:hidden;
+}
+.section-full::before{
+  content:'';position:absolute;inset:0;z-index:0;pointer-events:none;
+  background:
+    radial-gradient(ellipse 60% 50% at 10% 20%, rgba(0,180,216,0.06) 0%, transparent 70%),
+    radial-gradient(ellipse 50% 60% at 90% 80%, rgba(0,180,216,0.05) 0%, transparent 70%);
+}
+.section-full > *{position:relative;z-index:1}
+
+/* 4. ABOUT SECTION — circuit-style line grid */
+.bg-circuit{
+  position:relative;
+}
+.bg-circuit::before{
+  content:'';position:absolute;inset:0;z-index:0;pointer-events:none;
+  background-image:
+    linear-gradient(rgba(0,180,216,0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0,180,216,0.05) 1px, transparent 1px);
+  background-size:48px 48px;
+  mask-image:linear-gradient(to bottom, transparent 0%, #000 20%, #000 80%, transparent 100%);
+  -webkit-mask-image:linear-gradient(to bottom, transparent 0%, #000 20%, #000 80%, transparent 100%);
+}
+.bg-circuit > *{position:relative;z-index:1}
+
+/* 5. SCARCITY SECTION — amber glow blob */
+.bg-amber-glow{
+  position:relative;overflow:hidden;
+}
+.bg-amber-glow::before{
+  content:'';position:absolute;top:-60px;left:50%;transform:translateX(-50%);
+  width:600px;height:300px;
+  background:radial-gradient(ellipse, rgba(245,158,11,0.08) 0%, transparent 70%);
+  pointer-events:none;z-index:0;
+}
+.bg-amber-glow > *{position:relative;z-index:1}
+
+/* 6. FAQ SECTION — soft diagonal noise lines */
+.bg-faq{
+  position:relative;
+}
+.bg-faq::before{
+  content:'';position:absolute;inset:0;z-index:0;pointer-events:none;
+  background-image:repeating-linear-gradient(
+    45deg,
+    transparent,
+    transparent 30px,
+    rgba(0,180,216,0.025) 30px,
+    rgba(0,180,216,0.025) 31px
+  );
+}
+.bg-faq > *{position:relative;z-index:1}
+
+/* 7. CONTACT SECTION — keep existing bg but add left accent blob */
+.contact-section{
+  position:relative;overflow:hidden;
+}
+.contact-section::after{
+  content:'';position:absolute;bottom:-80px;right:-80px;
+  width:380px;height:380px;
+  background:radial-gradient(circle, rgba(0,180,216,0.07) 0%, transparent 65%);
+  pointer-events:none;z-index:0;border-radius:50%;
+}
+.contact-inner{position:relative;z-index:1}
+
+/* 8. SOLUTION / COMPARE SECTION — faint hex tiling */
+.bg-hex-tile{
+  position:relative;
+}
+.bg-hex-tile::before{
+  content:'';position:absolute;inset:0;z-index:0;pointer-events:none;
+  opacity:0.5;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='100'%3E%3Cpath d='M28 66L0 50V17L28 0l28 17v33z' fill='none' stroke='rgba(0,180,216,0.07)' stroke-width='1'/%3E%3C/svg%3E");
+  background-size:56px 100px;
+  mask-image:radial-gradient(ellipse 90% 90% at 50% 50%, #000 30%, transparent 100%);
+  -webkit-mask-image:radial-gradient(ellipse 90% 90% at 50% 50%, #000 30%, transparent 100%);
+}
+  .bg-hex-tile > *{position:relative;z-index:1}
+
+  /* Soft section tint for highlighted blocks */
+  .bg-soft-cyan{
+    background:
+      radial-gradient(120% 120% at 10% 0%, rgba(0,180,216,0.08) 0%, rgba(0,180,216,0.02) 45%, transparent 70%),
+      linear-gradient(180deg, rgba(248,251,255,0.95), rgba(244,250,255,0.95));
+  }
+
+</style>
+</head>
+<body>
+
+<!-- ── STICKY TOP OFFER BAR ── -->
+<div id="offer-bar">
+  <div class="offer-bar-left">
+    <img class="offer-bar-logo" src="images/logo.png" alt="NSU Secure Solutions logo">
+    <span class="offer-bar-brand">NSU SECURE SOLUTIONS</span>
+
+  </div>
+  <div class="timer-box">
+    ⏱ Seats closing in <span id="timer-top">10:00</span>
+  </div>
+  <button class="offer-bar-btn" onclick="openEnrollModal()">
+    Join FREE →
+  </button>
+</div>
+
+<!-- ── HERO ── -->
+<section class="hero">
+  <!-- Floating hex decorations -->
+  <div class="hero-hex" style="width:80px;height:80px;top:15%;left:3%;opacity:.4;animation:floatHex 7s ease-in-out infinite"></div>
+  <div class="hero-hex" style="width:48px;height:48px;top:65%;left:6%;opacity:.3;animation:floatHex 9s ease-in-out infinite 1s"></div>
+  <div class="hero-hex" style="width:60px;height:60px;top:20%;right:5%;opacity:.2;animation:floatHex 8s ease-in-out infinite .5s"></div>
+
+  <div class="hero-inner">
+    <!-- LEFT SIDE -->
+    <div class="hero-left">
+      <div class="hero-eyebrow" style="animation:fadeInLeft .7s ease both">NSU Secure Solutions &nbsp;·&nbsp; Cybersecurity Foundation Program 2025</div>
+      <h1 style="animation:fadeInLeft .7s ease .1s both">
+        You want to start a<br>
+        <span class="accent">Cybersecurity Career</span>…
+        <span class="dim">but don't know where to begin and feel <span class="typewriter" id="tw">stuck</span><span class="typewriter-punct">?</span></span>
+      </h1>
+      <p class="hero-sub" style="animation:fadeInLeft .7s ease .2s both">
+        Even if you come from a <strong>NON-IT background</strong>, you can learn
+        Cybersecurity basics and get a <strong>clear career path within 90 days</strong>.
+        Simple English. Practical skills. Zero prior knowledge required.
+      </p>
+      <div class="hero-cta-group" style="animation:fadeInLeft .7s ease .3s both">
+        <button class="hero-btn-main" onclick="openEnrollModal()">
+          👉 Join the FREE Cybersecurity Career Class
+        </button>
+        <div class="hero-microcopy">
+          <i class="fas fa-lock"></i>&nbsp; No fees &nbsp;·&nbsp; No catch &nbsp;·&nbsp; 60-min live session &nbsp;·&nbsp; Seats: <span id="seatCount">30</span> remaining
+        </div>
+      </div>
+      <div class="hero-trust stagger" style="animation:fadeInUp .7s ease .4s both">
+        <div class="trust-pill"><i class="fas fa-users"></i> 800+ Students Trained</div>
+        <div class="trust-pill"><i class="fas fa-map-marker-alt"></i> Tamil Nadu Based</div>
+        <div class="trust-pill"><i class="fas fa-chalkboard-teacher"></i> Certified Trainers</div>
+        <div class="trust-pill"><i class="fas fa-certificate"></i> Govt. Approved Institute</div>
+      </div>
+    </div>
+
+    <!-- RIGHT SIDE - Info Card -->
+    <div class="hero-right-panel" style="animation:fadeInRight .8s ease .2s both">
+      <div class="hero-card">
+        <div class="hero-card-title">Free Class — Live Stats</div>
+        <div class="hero-card-stat">
+          <span class="hcs-label">Seats Remaining</span>
+          <span class="hcs-val green" id="seatCountHero">30</span>
+        </div>
+        <div class="hero-card-stat">
+          <span class="hcs-label">Session Duration</span>
+          <span class="hcs-val cyan">60 min</span>
+        </div>
+        <div class="hero-card-stat">
+          <span class="hcs-label">Students Trained</span>
+          <span class="hcs-val">800+</span>
+        </div>
+        <div class="hero-card-stat">
+          <span class="hcs-label">Background Required</span>
+          <span class="hcs-val cyan">ZERO</span>
+        </div>
+        <div class="hero-card-stat">
+          <span class="hcs-label">Program Duration</span>
+          <span class="hcs-val">90 Days</span>
+        </div>
+        <div class="hero-card-badge" style="margin-top:20px">
+          <div class="label">Registration Fee</div>
+          <div class="val" style="font-size:22px;color:#00ff88;font-weight:900">₹ 0 — FREE</div>
+        </div>
+        <button onclick="openEnrollModal()" style="width:100%;margin-top:16px;background:rgba(0,180,216,0.12);border:1px solid rgba(0,180,216,0.3);color:#00b4d8;font-family:inherit;font-size:13px;font-weight:700;padding:12px;border-radius:8px;cursor:pointer;letter-spacing:.5px;transition:all .2s" onmouseover="this.style.background='rgba(0,180,216,0.2)'" onmouseout="this.style.background='rgba(0,180,216,0.12)'">
+          Enroll Now — It's Free →
+        </button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── MARQUEE ── -->
+<div class="marquee-wrap">
+  <div class="marquee-label">What you'll gain in this FREE class</div>
+  <div class="marquee-track">
+    <div class="marquee-item">🎯 90-Day Career Roadmap</div>
+    <div class="marquee-item">🛡️ Real Cybersecurity Concepts</div>
+    <div class="marquee-item">💼 Career Paths & Salaries</div>
+    <div class="marquee-item">🔧 Industry Tools Overview</div>
+    <div class="marquee-item">📄 Beginner Resume Template</div>
+    <div class="marquee-item">🗣️ Interview Basics Guide</div>
+    <div class="marquee-item">🎯 90-Day Career Roadmap</div>
+    <div class="marquee-item">🛡️ Real Cybersecurity Concepts</div>
+    <div class="marquee-item">💼 Career Paths & Salaries</div>
+    <div class="marquee-item">🔧 Industry Tools Overview</div>
+    <div class="marquee-item">📄 Beginner Resume Template</div>
+    <div class="marquee-item">🗣️ Interview Basics Guide</div>
+  </div>
+</div>
+
+<!-- ── PROBLEM ── -->
+<div class="section bg-dots">
+    <div class="section-label">The Problem</div>
+  <h2>Does this sound familiar? 😣</h2>
+  <p class="section-desc">Thousands of students across India are stuck in the exact same situation. Read this carefully.</p>
+  <div class="problem-grid">
+    <div class="problem-card">
+      <span class="p-icon">🎓</span>
+      <strong>You have a degree — but no job</strong>
+      <p>B.Sc, BCA, B.E. — you finished your course, got the certificate, but IT job interviews keep ending in rejection. The loop doesn't stop on its own.</p>
+    </div>
+    <div class="problem-card">
+      <span class="p-icon">👥</span>
+      <strong>Your friends have already settled into jobs</strong>
+      <p>Your classmates are posting job updates on LinkedIn. You're watching it happen. Without a clear direction, the frustration just keeps building.</p>
+    </div>
+    <div class="problem-card">
+      <span class="p-icon">📱</span>
+      <strong>You've watched hours of YouTube — still confused</strong>
+      <p>"Full cybersecurity course" — 10 hours, 20 hours. Always watching, always feeling incomplete. Random content without structure leads to zero real progress.</p>
+    </div>
+    <div class="problem-card">
+      <span class="p-icon">🤔</span>
+      <strong>"I know it's a good field… but where do I start?"</strong>
+      <p>The idea is right — cybersecurity demand is real, salaries are real. But without a concrete starting point, it stays just a wish. No action happens.</p>
+    </div>
+  </div>
+  <div class="callout">
+    <i class="fas fa-arrow-right"></i>
+    <strong>If any of this is your situation — keep reading.</strong> This page has the answer you've been looking for.
+  </div>
+</div>
+
+<div class="divider"></div>
+
+<!-- ── PAIN AMPLIFICATION ── -->
+      <div class="section-full bg-hero-section">
+    <div class="section-inner">
+    <div class="section-label">Pain Amplification</div>
+  <h2>Right now, you're stuck in… 💥</h2>
+  <p class="section-desc">Uncomfortable to read — but necessary to face honestly.</p>
+  <ul class="pain-list">
+    <li><span class="x">❌</span> No clear career direction — every day feels like the same loop</li>
+    <li><span class="x">❌</span> Low confidence — "I don't know enough to even begin"</li>
+    <li><span class="x">❌</span> Constant family pressure — "What are you doing? When will you get a job?"</li>
+    <li><span class="x">❌</span> Tried random courses — wasted time and money, still no results</li>
+    <li><span class="x">❌</span> Comparison with peers is silently killing your motivation</li>
+    <li><span class="x">❌</span> Non-IT background has you thinking "I'm not eligible for this"</li>
+  </ul>
+  <div class="consequence-box">
+    <span class="warn"><i class="fas fa-exclamation-triangle"></i> &nbsp;WARNING — READ THIS</span>
+    <h3>If you don't fix this direction problem…</h3>
+    <p>One year from now, you'll still be in the same place. Not because you're not capable — but because <strong>confusion without action equals zero progress</strong>. The cybersecurity field is growing fast and it won't wait.</p>
+  </div>
+  </div>
+</div>
+
+<!-- ── MID CTA 1 ── -->
+<div class="mid-cta">
+  <p>One <em>FREE class</em> can give you clarity, direction, and a real starting point.</p>
+  <a href="#" onclick="openEnrollModal();return false;" class="mid-cta-btn">
+    <i class="fas fa-arrow-right"></i> Join the FREE Class Now
+  </a>
+</div>
+
+<!-- ── SOLUTION / COMPARE ── -->
+  <div class="section-full bg-hero-section">
+  <div class="section-inner">
+    <div class="section-label">The Solution</div>
+  <h2>Introducing: NSU Secure Solutions <span style="color:#00b4d8">Cybersecurity Foundation Program</span></h2>
+  <p class="section-desc">Not just another course — a step-by-step career starting system</p>
+
+  <!-- New descriptive paragraph -->
+    <div class="highlight-note">
+      <p>You don't need more theory videos. You don't need random playlists. You need a <strong>structured path</strong> — starting from zero, building a solid foundation, and finishing with a <strong>clear career direction</strong> you can actually act on. That's exactly what this program delivers.</p>
+      </div>
+  
+    <p style="font-size:13px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:#94a3b8;margin-bottom:16px;">At a glance</p>
+  <div style="text-align:center;display:flex;justify-content:center;gap:36px;flex-wrap:wrap;margin-bottom:36px;padding:24px;background:#f8fafc;border-radius:10px;border:1px solid #e2e8f0">
+    <div style="text-align:center">
+      <div style="font-size:28px;font-weight:900;color:#00b4d8">90</div>
+      <div style="font-size:12px;color:#94a3b8">Day Path</div>
+    </div>
+    <div style="text-align:center">
+      <div style="font-size:28px;font-weight:900;color:#00b4d8">Simple</div>
+      <div style="font-size:12px;color:#94a3b8">English Teaching</div>
+    </div>
+    <div style="text-align:center">
+      <div style="font-size:28px;font-weight:900;color:#00b4d8">ZERO</div>
+      <div style="font-size:12px;color:#94a3b8">Background Needed</div>
+    </div>
+    <div style="text-align:center">
+      <div style="font-size:28px;font-weight:900;color:#00b4d8">Real</div>
+      <div style="font-size:12px;color:#94a3b8">World Focus</div>
+    </div>
+    </div>
+    </div>
+  </div>
+
+  <div class="section-full">
+    <div class="section-inner">
+      <div class="section-label" style="margin-bottom:12px">Why We're Different</div>
+      <h2 style="margin-bottom:6px">Most Courses vs <span style="color:#00b4d8">Our Approach</span></h2>
+      <p class="section-desc">An honest comparison — you decide.</p>
+      <div class="compare-grid comp-strong">
+    <div class="comp-col">
+      <div class="comp-head bad"><i class="fas fa-times-circle"></i> Most Courses</div>
+      <div class="comp-body bad-body">
+        <div class="comp-row bad-row"><span class="icon x">✗</span> Theory overload — confused and overwhelmed</div>
+        <div class="comp-row bad-row"><span class="icon x">✗</span> Heavy jargon with no real-world context</div>
+        <div class="comp-row bad-row"><span class="icon x">✗</span> No career direction after completion</div>
+        <div class="comp-row bad-row"><span class="icon x">✗</span> Generic content — not relevant to Indian job market</div>
+        <div class="comp-row bad-row"><span class="icon x">✗</span> Non-IT students feel lost and unsupported</div>
+        <div class="comp-row bad-row"><span class="icon x">✗</span> Certificate only — no practical skills</div>
+      </div>
+    </div>
+    <div class="comp-col">
+      <div class="comp-head good"><i class="fas fa-shield-halved"></i> NSU Foundation Program</div>
+      <div class="comp-body good-body">
+        <div class="comp-row good-row"><span class="icon check">✓</span> Clear, simple English — always easy to follow</div>
+        <div class="comp-row good-row"><span class="icon check">✓</span> Zero → Foundation → Career clarity — structured</div>
+        <div class="comp-row good-row"><span class="icon check">✓</span> Beginner-friendly — NON-IT students welcome</div>
+        <div class="comp-row good-row"><span class="icon check">✓</span> Real-world concepts from Day 1</div>
+        <div class="comp-row good-row"><span class="icon check">✓</span> Career paths + what companies actually want</div>
+        <div class="comp-row good-row"><span class="icon check">✓</span> Step-by-step — no overwhelm, no confusion</div>
+      </div>
+    </div>
+    </div>
+  </div>
+</div>
+
+<div class="divider"></div>
+
+<!-- ── CURRICULUM ── -->
+  <div class="section-full bg-hero-section">
+  <div class="section-inner">
+      <div class="section-label">Curriculum</div>
+    <h2>What You Will Learn 🎯</h2>
+    <p class="section-desc">Not just topics — real outcomes you can use in interviews and on the job.</p>
+    <div class="learn-grid">
+      <div class="learn-item">
+        <div class="learn-num">01</div>
+        <div class="learn-text">
+          <h4>What is Cybersecurity — Real Understanding</h4>
+          <p>No textbook definitions. You'll understand what we protect, who attacks it, and why it's one of the most in-demand fields in 2025.</p>
+        </div>
+      </div>
+      <div class="learn-item">
+        <div class="learn-num">02</div>
+        <div class="learn-text">
+          <h4>Types of Cyber Attacks</h4>
+          <p>Phishing, ransomware, social engineering, man-in-the-middle — real examples, clear explanations. Those scary news headlines will finally make sense.</p>
+        </div>
+      </div>
+      <div class="learn-item">
+        <div class="learn-num">03</div>
+        <div class="learn-text">
+          <h4>Basic Tools Used in the Industry</h4>
+          <p>Nmap, Wireshark, Burp Suite — what they are, why companies use them, and how to start exploring them safely and legally.</p>
+        </div>
+      </div>
+      <div class="learn-item">
+        <div class="learn-num">04</div>
+        <div class="learn-text">
+          <h4>Career Paths in Cybersecurity</h4>
+          <p>SOC Analyst, Ethical Hacker, Security Consultant, Bug Bounty Hunter — which path fits your background, realistic salary ranges, and the Indian job market reality.</p>
+        </div>
+      </div>
+      <div class="learn-item">
+        <div class="learn-num">05</div>
+        <div class="learn-text">
+          <h4>How to Start from Zero</h4>
+          <p>All you need is a laptop. We give you a structured 90-day starting plan using free tools and free platforms — no expensive setup required.</p>
+        </div>
+      </div>
+      <div class="learn-item">
+        <div class="learn-num">06</div>
+        <div class="learn-text">
+          <h4>What Skills Companies Actually Expect</h4>
+          <p>We break down real job descriptions, identify the skill gaps, and tell you what to learn first — so you don't waste time on the wrong things.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ── MID CTA 2 ── -->
+<div class="mid-cta">
+  <p>All of this starts in <em>one FREE class</em> — zero risk for you.</p>
+  <a href="https://wa.me/919677617985?text=Hi%20NSU%2C%20I%20want%20to%20join%20the%20FREE%20Cybersecurity%20Career%20Class" class="mid-cta-btn" target="_blank">
+    <i class="fas fa-arrow-right"></i> Register for the FREE Class
+  </a>
+</div>
+
+<!-- ── WHO IS THIS FOR ── -->
+<div class="section bg-dots">
+    <div class="section-label">Audience Fit</div>
+  <h2>Who Is This For? 🎯</h2>
+  <p class="section-desc">Read this carefully before registering — we believe in honest filters.</p>
+  <div class="who-grid">
+    <div class="who-col">
+      <div class="who-head yes"><i class="fas fa-check-circle"></i> This IS For You ✅</div>
+      <ul class="who-list yes-list">
+        <li><span style="color:#16a34a">✅</span> Final year students unsure about what to do next</li>
+        <li><span style="color:#16a34a">✅</span> Graduates who haven't landed a job yet and feel confused</li>
+        <li><span style="color:#16a34a">✅</span> Professionals considering a career switch into tech</li>
+        <li><span style="color:#16a34a">✅</span> Class 10 / 11 / 12 students who want to start early</li>
+        <li><span style="color:#16a34a">✅</span> Arts / Commerce / Diploma backgrounds wanting to enter IT</li>
+        <li><span style="color:#16a34a">✅</span> Anyone who wants clear, structured guidance — not random videos</li>
+      </ul>
+    </div>
+    <div class="who-col">
+      <div class="who-head no"><i class="fas fa-times-circle"></i> This is NOT For You ❌</div>
+      <ul class="who-list no-list">
+        <li><span style="color:#ef4444">❌</span> Experienced cybersecurity professionals — this is foundation level</li>
+        <li><span style="color:#ef4444">❌</span> People who only want a certificate, not real skills</li>
+        <li><span style="color:#ef4444">❌</span> Anyone expecting results without consistent effort — shortcuts don't exist</li>
+        <li><span style="color:#ef4444">❌</span> People who won't attend sessions or practice on their own</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<div class="divider"></div>
+
+<!-- ── BONUSES ── -->
+<div class="section-full" style="background:linear-gradient(135deg,#0d1f35 0%,#0a1628 50%,#0d2137 100%);border-top:none;border-bottom:none;position:relative;overflow:hidden;">
+  <!-- bg decoration -->
+  <div style="position:absolute;top:-80px;right:-80px;width:400px;height:400px;background:radial-gradient(circle,rgba(0,180,216,0.10) 0%,transparent 70%);pointer-events:none;border-radius:50%"></div>
+  <div style="position:absolute;bottom:-60px;left:-60px;width:300px;height:300px;background:radial-gradient(circle,rgba(0,255,136,0.06) 0%,transparent 70%);pointer-events:none;border-radius:50%"></div>
+  <div class="section-inner">
+      <div class="section-label" style="color:#00b4d8">Bonus Value</div>
+    <h2 style="color:#fff;">You Also Get These <span style="color:#00b4d8">FREE</span> 🎁</h2>
+    <p class="section-desc" style="color:rgba(255,255,255,0.55);">When you register for the free class, these bonus resources come with it — at no cost.</p>
+    <div class="bonus-grid">
+      <div class="bonus-card" style="background:rgba(255,255,255,0.04);border-color:rgba(0,180,216,0.2);border-top-color:#00b4d8;">
+        <div class="bonus-tag">BONUS 1</div>
+        <div class="bonus-icon" style="color:#00b4d8"><i class="fas fa-map"></i></div>
+        <h4 style="color:#fff">Cybersecurity Career Roadmap PDF</h4>
+        <p style="color:rgba(255,255,255,0.55)">2025 edition — India job market specific. Where to start, which certification to take first, which career path fits your background.</p>
+        <span class="bonus-value">FREE</span>
+      </div>
+      <div class="bonus-card" style="background:rgba(255,255,255,0.04);border-color:rgba(0,180,216,0.2);border-top-color:#00b4d8;">
+        <div class="bonus-tag">BONUS 2</div>
+        <div class="bonus-icon" style="color:#00b4d8"><i class="fas fa-file-alt"></i></div>
+        <h4 style="color:#fff">Beginner Resume Template</h4>
+        <p style="color:rgba(255,255,255,0.55)">Even with zero experience — a cybersecurity-focused resume template with guidance on how to fill it and what to highlight.</p>
+        <span class="bonus-value">FREE</span>
+      </div>
+      <div class="bonus-card" style="background:rgba(255,255,255,0.04);border-color:rgba(0,180,216,0.2);border-top-color:#00b4d8;">
+        <div class="bonus-tag">BONUS 3</div>
+        <div class="bonus-icon" style="color:#00b4d8"><i class="fas fa-comments"></i></div>
+        <h4 style="color:#fff">Interview Basics Guide</h4>
+        <p style="color:rgba(255,255,255,0.55)">Frequently asked questions in entry-level cybersecurity interviews — with model answers you can adapt even as a beginner.</p>
+        <span class="bonus-value">FREE</span>
+      </div>
+      <div class="bonus-card" style="background:rgba(255,255,255,0.04);border-color:rgba(0,180,216,0.2);border-top-color:#00b4d8;">
+        <div class="bonus-tag">BONUS 4</div>
+        <div class="bonus-icon" style="color:#00b4d8"><i class="fas fa-tools"></i></div>
+        <h4 style="color:#fff">Starter Tool List for Practice</h4>
+        <p style="color:rgba(255,255,255,0.55)">A curated list of free tools to set up your own practice environment. Kali Linux, TryHackMe, and more — everything you need to start on your own laptop.</p>
+        <span class="bonus-value">FREE</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ── ABOUT ── -->
+<div class="section bg-circuit">
+    <div class="section-label">About</div>
+  <h2>Who Are We? 👨‍💼</h2>
+  <div class="about-wrap" style="margin-top:24px">
+      <div class="about-visual">
+        <div class="about-logo">
+          <img src="images/logo2.png" alt="NSU Secure Solutions logo">
+        </div>
+      <div class="about-stats">
+        <div class="astat"><strong>800+</strong><span>Trained</span></div>
+        <div class="astat"><strong>6+</strong><span>Years</span></div>
+        <div class="astat"><strong>2019</strong><span>Founded</span></div>
+      </div>
+    </div>
+    <div class="about-text">
+      <h3>A growing cybersecurity company — rooted in Tamil Nadu.</h3>
+      <p>This program is created by <strong>NSU Secure Solutions</strong> — a cybersecurity services and training company based in Chennai and Cuddalore, Tamil Nadu.</p>
+      <p>Our training arm, <strong>Vishan Computer Education</strong> (est. 2019), is a Government CSC Academy approved institute with over 800 students trained. We're not a YouTube channel. We're a real organization doing real cybersecurity work.</p>
+      <p>Our trainers are active professionals — <strong>CEH and CompTIA Security+ certified</strong> — who work on live client security projects. What we teach comes directly from what we do in the real world.</p>
+      <ul class="focus-list">
+        <li><i class="fas fa-check"></i> Real-world understanding — not textbook content</li>
+        <li><i class="fas fa-check"></i> Practical learning — tools, labs, real application</li>
+        <li><i class="fas fa-check"></i> Career direction — not just a certificate at the end</li>
+        <li><i class="fas fa-check"></i> Affordable pricing — designed for Tier 2 India students</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<!-- ── MID CTA 3 ── -->
+<div class="mid-cta">
+  <p>Real institute. <em>Real trainers. Real direction.</em> — Experience it for free.</p>
+  <a href="#" onclick="openEnrollModal();return false;" class="mid-cta-btn">
+    <i class="fas fa-arrow-right"></i> Join the FREE Class
+  </a>
+</div>
+
+<!-- ── REALITY CHECK ── -->
+  <div class="section-full bg-hero-section">
+  <div class="section-inner">
+    <div class="section-label">Reality Check</div>
+  <h2>Cybersecurity is NOT… ⚠️</h2>
+  <p class="section-desc">We believe in honesty over hype. Clear expectations before you start.</p>
+  <div class="reality-grid">
+    <div class="reality-card">
+      <div class="reality-label"><i class="fas fa-times"></i> NOT THIS</div>
+      <h4>Easy money — "₹1 lakh in one month"</h4>
+      <p>Ignore the YouTube ads and fake promises. Cybersecurity is a serious professional field. A real career takes time, dedication, and consistent learning.</p>
+    </div>
+    <div class="reality-card">
+      <div class="reality-label"><i class="fas fa-times"></i> NOT THIS</div>
+      <h4>A one-week skill — "5-day bootcamp, job ready"</h4>
+      <p>Building a solid foundation takes 30–60 days of regular practice. Being interview-ready takes 3–6 months of committed effort. There are no shortcuts.</p>
+    </div>
+    <div class="reality-card">
+      <div class="reality-label"><i class="fas fa-times"></i> NOT THIS</div>
+      <h4>A shortcut career requiring zero effort</h4>
+      <p>You need effort, practice, and curiosity. If you're not ready to put in consistent work, no course anywhere will get you results. That's just the truth.</p>
+    </div>
+  </div>
+    <div class="reality-bridge highlight-note">
+      <p>👉 But with <em>the right guidance</em>, you can start correctly — avoid wasting years on wrong paths, wrong courses, and wrong expectations. That's exactly what this FREE class gives you.</p>
+    </div>
+  </div>
+  </div>
+
+<div class="divider"></div>
+
+<!-- ── SCARCITY ── -->
+<div class="section-sm bg-amber-glow">
+  <div class="scarcity-box">
+    <div class="scarcity-icon"><i class="fas fa-hourglass-half"></i></div>
+    <h3>Limited Seats Per Batch — <span style="color:#d97706">Filling Fast ⏳</span></h3>
+    <p>We intentionally keep batches small so every student gets live guidance, personal support, and real interaction — not a generic large-batch experience.</p>
+    <div class="batch-counter">
+      <span class="n" id="seatCountBox">30</span>
+      <span class="l">students only<br>per FREE class batch</span>
+    </div>
+    <p class="batch-note"><i class="fas fa-circle" style="color:#ef4444;font-size:8px"></i>&nbsp; Next batch confirmed — seats are going. Register before it closes.</p>
+  </div>
+</div>
+
+<!-- ── MAIN CTA ── -->
+<section class="cta-section" id="register">
+  <div class="section-label" style="justify-content:center;color:#00b4d8">Free Masterclass</div>
+  <h2>Stop wasting time in confusion.<br>Start your journey <span class="accent">the right way.</span></h2>
+  <p class="sub">Join the FREE Cybersecurity Career Class.<br>90-day path. Simple English. Zero background needed. Register in 2 minutes.</p>
+  <a href="#" onclick="openEnrollModal();return false;" class="cta-main-btn">
+    👉 Join the FREE Cybersecurity Career Class
+  </a>
+  <div class="cta-guarantees">
+    <div class="guar-item"><i class="fas fa-check-circle"></i> 100% Free</div>
+    <div class="guar-item"><i class="fas fa-check-circle"></i> No spam</div>
+    <div class="guar-item"><i class="fas fa-check-circle"></i> Plain English</div>
+    <div class="guar-item"><i class="fas fa-check-circle"></i> Live session</div>
+    <div class="guar-item"><i class="fas fa-check-circle"></i> Q&amp;A included</div>
+  </div>
+</section>
+
+<!-- ── FAQ ── -->
+<div class="section bg-faq">
+    <div class="section-label">FAQ</div>
+  <h2>Your Questions — <span style="color:#00b4d8">Answered Honestly.</span> ❓</h2>
+  <p class="section-desc" style="margin-bottom:24px"></p>
+  <div class="faq-wrap">
+    <div class="faq-item">
+      <button class="faq-q" onclick="toggleFaq(this)">I'm from a NON-IT background. Can I still join?<span class="arrow">+</span></button>
+      <div class="faq-a"><span class="txt-green">👉 Absolutely yes.</span> This program is specifically designed for beginners — including people from Arts, Commerce, Diploma, and non-technical backgrounds. We start from absolute zero, with no IT knowledge assumed. Your background is never a barrier here.</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" onclick="toggleFaq(this)">My English is not very strong. Will I be able to follow?<span class="arrow">+</span></button>
+      <div class="faq-a"><span class="txt-green">👉 Yes, completely.</span> We teach in clear, simple English. Industry terms are explained in plain language. This program was designed specifically for students who find heavy technical English intimidating. Language will never be an obstacle here.</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" onclick="toggleFaq(this)">Is there a job guarantee?<span class="arrow">+</span></button>
+      <div class="faq-a"><span class="txt-red">No fake promises here.</span> "100% placement guarantee" is a marketing claim — not reality. What we do promise: we show you the correct path, teach you real skills, and support you with resume prep and interview coaching. Your effort combined with our guidance leads to real career outcomes. Honest direction is worth far more than a hollow guarantee.</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" onclick="toggleFaq(this)">How much does it cost? Do I pay to attend the free class?<span class="arrow">+</span></button>
+      <div class="faq-a"><span class="txt-green">The FREE class is 100% free.</span> No registration fee. No hidden charges. Just click register, get your session link, and show up. The full Foundation Program has an affordable fee — designed for Tier 2 India students, not priced like a premium Chennai institute. Full details are shared inside the free class.</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" onclick="toggleFaq(this)">Is this online or offline? Do I need a laptop?<span class="arrow">+</span></button>
+      <div class="faq-a">The FREE class is <strong>fully online</strong> (Zoom / Google Meet) — join from anywhere in India. The full course runs in a hybrid model — Cuddalore center access plus an online option. For a laptop: a basic machine (8GB RAM, i3 or equivalent) is sufficient for practice. If you don't have a laptop, we'll discuss alternatives during the free class.</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" onclick="toggleFaq(this)">Do I need to know coding to learn cybersecurity?<span class="arrow">+</span></button>
+      <div class="faq-a"><span class="txt-green">No heavy coding needed at the entry level.</span> Networking concepts, how to use security tools, and understanding attack methodologies matter more at the start. Basic scripting (like Python basics) comes later in the journey. The foundation stage has zero coding pressure.</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" onclick="toggleFaq(this)">How do I register? What's the process?<span class="arrow">+</span></button>
+      <div class="faq-a">Super simple — click the "Join FREE Class" button on this page. It opens WhatsApp directly. Send us your name, location, and educational background. We'll confirm your session date and send the link. The whole process takes about 2 minutes.</div>
+    </div>
+  </div>
+</div>
+
+<div class="divider"></div>
+
+<!-- ── CONTACT ── -->
+<div class="contact-section">
+  <div class="contact-inner">
+    <div class="section-label">Contact Us</div>
+    <h2 style="font-size:clamp(22px,4vw,32px);font-weight:800;color:#0f172a;margin-bottom:6px">Get in Touch</h2>
+    <p style="font-size:15px;color:#64748b">We're here to help. Reach us through any of the channels below.</p>
+    <div class="contact-grid">
+      <div class="contact-card"><div class="ci">📞</div><div><h4>Phone</h4><p><a href="tel:9677617985">9677617985</a></p></div></div>
+      <div class="contact-card"><div class="ci">✉️</div><div><h4>Email</h4><p><a href="/cdn-cgi/l/email-protection#91f8fff7fed1ffe2e4e2fefde4e5f8feffe2bff2fefc"><span class="__cf_email__" data-cfemail="b5dcdbd3daf5dbc6c0c6dad9c0c1dcdadbc69bd6dad8">[email&#160;protected]</span></a></p></div></div>
+      <div class="contact-card"><div class="ci">🌐</div><div><h4>Website</h4><p><a href="https://www.nsusolutions.com" target="_blank">www.nsusolutions.com</a></p></div></div>
+      <div class="contact-card"><div class="ci">📍</div><div><h4>Cuddalore Branch</h4><p>Old Indian Bank Building, Ramanatham – Tholudur, 606303</p></div></div>
+      <div class="contact-card" style="grid-column:1/-1"><div class="ci">📍</div><div><h4>Chennai Branch</h4><p>New Srivari Building, 62/2B1, Rayala Nagar, Ramapuram, Chennai – 600089</p></div></div>
+    </div>
+  </div>
+</div>
+
+<!-- ── FINAL CTA ── -->
+<div style="background:linear-gradient(160deg,#0a0f1e,#0d2137);padding:60px 20px;text-align:center;position:relative;overflow:hidden">
+  <div style="position:absolute;inset:0;background:radial-gradient(ellipse at 50% 30%,rgba(0,180,216,0.08) 0%,transparent 65%);pointer-events:none"></div>
+  <h2 style="font-size:clamp(22px,4vw,38px);font-weight:900;color:#fff;margin-bottom:10px">Your cybersecurity journey starts<br><span style="color:#00b4d8">with this one FREE class.</span></h2>
+  <p style="font-size:16px;color:rgba(255,255,255,0.55);margin-bottom:28px">Don't wait another day. Seats are limited. The decision is simple.</p>
+  <a href="#" onclick="openEnrollModal();return false;" class="cta-main-btn">
+    👉 Join the FREE Cybersecurity Career Class
+  </a>
+  <p style="font-size:12px;color:rgba(255,255,255,0.25);margin-top:16px">
+    <i class="fas fa-shield-alt" style="color:#00ff88"></i> &nbsp; No spam &nbsp;·&nbsp; 100% Free &nbsp;·&nbsp; Takes 2 minutes to register
+  </p>
+</div>
+
+<!-- ── FOOTER ── -->
+<footer style="background:#0a0f1e;border-top:1px solid rgba(255,255,255,0.06);padding:36px 20px;text-align:center">
+  <div style="font-size:13px;font-weight:800;color:#00b4d8;margin-bottom:6px;letter-spacing:1px">NSU SECURE_SOLUTIONS</div>
+  <p style="font-size:13px;color:#44445a;margin-bottom:4px">NSU Secure Solutions Private Limited &amp; Vishan Computer Education</p>
+  <p style="font-size:13px;color:#44445a;margin-bottom:16px">Cuddalore &amp; Chennai, Tamil Nadu, India</p>
+  <div style="display:flex;justify-content:center;gap:24px;flex-wrap:wrap;margin-bottom:20px">
+      <a href="privacy-policy.html" style="font-size:12px;color:#44445a;text-decoration:none;letter-spacing:.5px">Privacy Policy</a>
+      <a href="terms-of-use.html" style="font-size:12px;color:#44445a;text-decoration:none;letter-spacing:.5px">Terms of Use</a>
+      <a href="contact.html" style="font-size:12px;color:#44445a;text-decoration:none;letter-spacing:.5px">Contact</a>
+    <a href="#" style="font-size:12px;color:#44445a;text-decoration:none;letter-spacing:.5px">Instagram</a>
+    <a href="https://wa.me/919677617985" style="font-size:12px;color:#44445a;text-decoration:none;letter-spacing:.5px">WhatsApp</a>
+  </div>
+  <p style="font-size:11px;color:#44445a;opacity:.5;max-width:600px;margin:0 auto">© 2025 NSU Secure Solutions Pvt. Ltd. All rights reserved. Cybersecurity training for educational and career development purposes only.</p>
+</footer>
+
+<!-- ── ENROLL MODAL ── -->
+<div class="modal-overlay" id="enrollModal" onclick="if(event.target===this)closeEnrollModal()">
+  <div class="modal-box">
+    <button class="modal-close" onclick="closeEnrollModal()">×</button>
+    <div id="enrollFormWrap">
+      <div class="modal-badge">100% FREE — No Registration Fee</div>
+      <h3>Reserve Your FREE Seat 🎯</h3>
+      <p>60-min live session. Limited to 30 seats per batch. Fill in your details and we'll confirm your spot.</p>
+      <div class="form-row">
+        <div class="form-group">
+          <label>First Name *</label>
+          <input type="text" id="ef-fname" placeholder="Your first name" required>
+        </div>
+        <div class="form-group">
+          <label>Last Name</label>
+          <input type="text" id="ef-lname" placeholder="Last name">
+        </div>
+      </div>
+      <div class="form-group">
+        <label>Mobile Number *</label>
+        <input type="tel" id="ef-phone" placeholder="10-digit mobile number" required>
+      </div>
+      <div class="form-group">
+        <label>Email Address</label>
+        <input type="email" id="ef-email" placeholder="your@email.com">
+      </div>
+      <div class="form-group">
+        <label>Educational Background *</label>
+        <select id="ef-bg">
+          <option value="">Select your background</option>
+          <option>B.Sc / BCA / B.Tech / B.E.</option>
+          <option>Arts / Commerce / B.A. / B.Com</option>
+          <option>Diploma / Polytechnic</option>
+          <option>12th Standard / HSC</option>
+          <option>Working Professional</option>
+          <option>Other</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label>District / City *</label>
+        <input type="text" id="ef-city" placeholder="e.g. Cuddalore, Chennai, Trichy…" required>
+      </div>
+      <button class="enroll-submit" onclick="submitEnrollForm()">
+        ✅ &nbsp;Confirm My FREE Seat →
+      </button>
+      <div class="modal-note"><i class="fas fa-lock"></i> Your details are safe. Zero spam. No hidden charges.</div>
+    </div>
+    <div class="enroll-success" id="enrollSuccess">
+      <div class="big-check">🎉</div>
+      <h4>You're Registered!</h4>
+      <p>Thanks for enrolling! Our team will reach out to you within 24 hours to confirm your session date and share the joining link.</p>
+      <p style="margin-top:12px;font-size:13px;color:#94a3b8">For urgent queries call <strong style="color:#00b4d8">9677617985</strong></p>
+    </div>
+  </div>
+</div>
+
+<!-- ── BOTTOM STICKY BAR ── -->
+<div id="bottom-bar">
+  <div>
+    <div class="bottom-price">
+      <span class="free-label">100% FREE</span>
+    </div>
+    <div class="bottom-timer">⏱ Seats closing in <span id="timer-bottom">10:00</span></div>
+  </div>
+  <div style="display:flex;align-items:center;gap:12px">
+    <div class="bottom-safe">🔒 Secure</div>
+    <button class="bottom-btn" onclick="openEnrollModal()">
+      🔒 Join Now
+    </button>
+  </div>
+</div>
+
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
+/* ── COUNTDOWN TIMER ── */
+let totalSeconds = 20 * 60;
+function formatTime(s){
+  const m = Math.floor(s/60).toString().padStart(2,'0');
+  const sec = (s%60).toString().padStart(2,'0');
+  return m+':'+sec;
+}
+function tick(){
+  if(totalSeconds>0) totalSeconds--;
+  const t = formatTime(totalSeconds);
+  document.getElementById('timer-top').textContent = t;
+  document.getElementById('timer-bottom').textContent = t;
+}
+setInterval(tick,1000);
+
+/* ── FAQ TOGGLE ── */
+function toggleFaq(btn){
+  const item = btn.parentElement;
+  item.classList.toggle('open');
+}
+
+/* ── TYPEWRITER ── */
+  const words = ['stuck','confused','lost','overwhelmed','waiting'];
+  let wi=0,ci=0,deleting=false;
+  const twEl = document.getElementById('tw');
+  if(twEl){
+    function typeLoop(){
+      const word = words[wi];
+      if(!deleting){
+        twEl.textContent = word.slice(0,++ci);
+          if(ci===word.length){deleting=true;setTimeout(typeLoop,2000);return;}
+      } else {
+        twEl.textContent = word.slice(0,--ci);
+        if(ci===0){deleting=false;wi=(wi+1)%words.length;}
+      }
+        setTimeout(typeLoop, deleting?200:300);
+    }
+  }
+typeLoop();
+
+/* ── SEAT COUNTER ── */
+let seats=30;
+function syncSeats(){
+  ['seatCount','seatCountBox','seatCountHero'].forEach(id=>{
+    const el=document.getElementById(id);
+    if(el) el.textContent=seats;
+  });
+}
+function tickSeats(){
+  if(seats>18&&Math.random()<0.3){
+    seats--;
+    syncSeats();
+  }
+}
+setInterval(tickSeats,12000);
+
+/* ── BOTTOM BAR HIDE ON TOP ── */
+window.addEventListener('scroll',()=>{
+  const bar=document.getElementById('bottom-bar');
+  if(!bar) return;
+  bar.style.transform = window.scrollY < 300 ? 'translateY(100%)' : 'translateY(0)';
+  bar.style.transition = 'transform .3s ease';
+});
+
+/* ── ENROLL MODAL ── */
+function openEnrollModal(){
+  document.getElementById('enrollModal').classList.add('open');
+  document.body.style.overflow='hidden';
+}
+function closeEnrollModal(){
+  document.getElementById('enrollModal').classList.remove('open');
+  document.body.style.overflow='';
+}
+function submitEnrollForm(){
+  const fname = document.getElementById('ef-fname').value.trim();
+  const phone = document.getElementById('ef-phone').value.trim();
+  const bg = document.getElementById('ef-bg').value;
+  const city = document.getElementById('ef-city').value.trim();
+  if(!fname){alert('Please enter your first name.');return;}
+  if(!phone||phone.length<10){alert('Please enter a valid 10-digit mobile number.');return;}
+  if(!bg){alert('Please select your educational background.');return;}
+  if(!city){alert('Please enter your city/district.');return;}
+  // Show success
+  document.getElementById('enrollFormWrap').style.display='none';
+  document.getElementById('enrollSuccess').style.display='block';
+  // Optionally decrement seat count
+  if(seats>0){seats--;syncSeats();}
+}
+// Close on Escape
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeEnrollModal();});
+
+/* ── SCROLL REVEAL ANIMATIONS ── */
+  const supportsIO = 'IntersectionObserver' in window;
+  const revealObs = supportsIO ? new IntersectionObserver((entries)=>{
+    entries.forEach(e=>{
+      if(e.isIntersecting){
+        e.target.classList.add('visible');
+      }
+    });
+  },{threshold:0.12}) : null;
+
+  function observeOrShow(el){
+    if(revealObs){
+      revealObs.observe(el);
+    } else {
+      el.classList.add('visible');
+    }
+  }
+  
+  document.querySelectorAll('.reveal,.reveal-left,.reveal-scale,.stagger').forEach(el=>{
+    observeOrShow(el);
+  });
+  
+  function initReveals(){
+    document.querySelectorAll('.section h2,.section-full h2,.section-label').forEach((el,i)=>{
+      el.classList.add('reveal');
+      observeOrShow(el);
+    });
+    document.querySelectorAll('.problem-card,.learn-item,.bonus-card,.comp-col,.who-col,.reality-card').forEach(el=>{
+      el.classList.add('reveal-scale');
+      observeOrShow(el);
+    });
+    document.querySelectorAll('.pain-list,.hero-trust,.about-stat-row,.contact-grid').forEach(el=>{
+      el.classList.add('stagger');
+      observeOrShow(el);
+    });
+  }
+
+  if(document.readyState === 'loading'){
+    document.addEventListener('DOMContentLoaded', initReveals);
+  } else {
+    initReveals();
+  }
+</script>
